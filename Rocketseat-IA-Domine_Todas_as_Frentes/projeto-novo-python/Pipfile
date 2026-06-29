@@ -5,8 +5,8 @@ name = "pypi"
 
 [packages]
 panda = "*"
-pandas = "*"
 matplotlib = "*"
+pandas = "*"
 
 [dev-packages]
 ipykernel = "*"
